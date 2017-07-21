@@ -1,0 +1,14 @@
+# Setup my website
+
+## Introduction : 
+
+Setupmywebsite, as the name tells you, give you the possibility of making your own website. It's a school project, made by Sinicha Rados, Robin Thorel, Younes Diouri and Nana Onesie. 
+
+## Install : 
+
+- Fast install. You can clone the project into your local server folder. 
+`git clone https://github.com/RobinTHOREL/setupmywebsite.git`
+
+Or via composer  : 
+`require : { "esgiiw/setupmywebsite : "~1.0"`
+
