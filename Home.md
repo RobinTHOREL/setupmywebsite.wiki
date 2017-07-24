@@ -12,3 +12,5 @@ Setupmywebsite, as the name tells you, give you the possibility of making your o
 Or via composer  : 
 `require : { "esgiiw/setupmywebsite : "~1.0"`
 
+Or go to our website: 
+ http://setup-my.website
