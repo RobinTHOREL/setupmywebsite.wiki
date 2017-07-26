@@ -16,3 +16,9 @@ or
 
 Or go to our website: 
  http://setup-my.website
+
+### Setup : 
+
+- On the first install, you'll have to enter your Database and your Administrator settings.
+Be careful on setting the right Database name (it should exists already and be empty). 
+If the install is successful, you can access your local website frontpage. Use the login interface to access the back.
