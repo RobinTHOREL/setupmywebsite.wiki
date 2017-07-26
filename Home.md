@@ -9,8 +9,10 @@ Setupmywebsite, as the name tells you, give you the possibility of making your o
 - Fast install. You can clone the project into your local server folder. 
 `git clone https://github.com/RobinTHOREL/setupmywebsite.git`
 
-Or via composer  : 
+Or via composer  : (in your composer.json)
 `require : { "esgiiw/setupmywebsite : "~1.0"`
+or
+`composer require esgiiw/setupmywebsite`
 
 Or go to our website: 
  http://setup-my.website
